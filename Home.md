@@ -1,4 +1,4 @@
-OpenOR
+OpenATOR
 ==========
 
 OpenATOR is an implementation of BAI's Parallax Resolvable Depth Axis Transformation Object Recognition (PRDATOR).
