@@ -40,23 +40,8 @@ Project files do not include source (which should be downloaded separately and e
 
 Documentation
 ---------
-Source documentation has been automatically generated using OpenCS (Code Structure Viewer).
 
 * [ORSoftwareDocumentation-27July2015aDRAFT.pdf](https://sourceforge.net/projects/openor/files/documentation/ORSoftwareDocumentation-27July2015aDRAFT.pdf) - ATOR Software Documentation DRAFT (27 July 2015)
-* [OpenORsourceAutoDocumentationBasicList-03October2016-html.zip](https://sourceforge.net/projects/openor/files/documentation/OpenORsourceAutoDocumentationBasicList-03October2016-html.zip) - OpenATOR documentation - Basic Function Content (03 October 2016)
-* [OpenORsourceAutoDocumentationDetailedList-03October2016-html.zip](https://sourceforge.net/projects/openor/files/documentation/OpenORsourceAutoDocumentationDetailedList-03October2016-html.zip) - OpenATOR documentation - Detailed Function Content (03 October 2016)
-* [OpenORsourceAutoDocumentationBasicClassList-03October2016-html.zip](https://sourceforge.net/projects/openor/files/documentation/OpenORsourceAutoDocumentationBasicClassList-03October2016-html.zip) - OpenATOR documentation - Basic Class Content (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/openor/files/documentation/README.txt) - Copyright information
-
-
-Code Structure
----------
-
-* [OpenOR-03October2016-codeStructure.svg.zip](https://sourceforge.net/projects/openor/files/codeStructure/OpenOR-03October2016-codeStructure.svg.zip) - OpenATOR Code Structure (03 October 2016)
-* [OpenOR-03October2016-codeStructure.pdf](https://sourceforge.net/projects/openor/files/codeStructure/OpenOR-03October2016-codeStructure.pdf) - OpenATOR Code Structure (03 October 2016)
-* [OpenOR-03October2016-codeStructure-withFunctions.svg.zip](https://sourceforge.net/projects/openor/files/codeStructure/OpenOR-03October2016-codeStructure-withFunctions.svg.zip) - OpenATOR Code Structure - with Functions (03 October 2016)
-* [OpenOR-03October2016-codeStructure-withFunctions.pdf](https://sourceforge.net/projects/openor/files/codeStructure/OpenOR-03October2016-codeStructure-withFunctions.pdf) - OpenATOR Code Structure - with Functions (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/openor/files/codeStructure/README.txt) - Copyright information
 
 
 Examples
