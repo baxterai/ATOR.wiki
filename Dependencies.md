@@ -794,13 +794,13 @@ MySQL Server+Client may be downloaded via;
 OpenATOR Compilation
 =================================
 	
-	Compile ATOR.exe
+	Compile OpenATOR.exe
 
 	(Linux Only)
 	open SHAREDglobalDefs.h,
 		ensure #define LINUX is added
 		ensure only #define COMPILE_OR is uncommented
-	cp makefile.OR makefile
+	cp makefile.OpenATOR makefile
 	./clear.bat (rm *.o)
 	make
 
