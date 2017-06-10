@@ -2,7 +2,7 @@ Usage Instructions
 =================================
 
 * Install all necessary [[Dependencies]] for OpenATOR
-* Download and extract the OpenATOR binary for your platform (Linux / Windows) (or alternatively, download the OpenATOR source and compile your own executable)
+* Download the OpenATOR source and compile your own executable
 * Place the ATORrules.xml file if existent in your input folder (e.g. folder containing OpenATOR.exe)
 * Execute the program based upon the command line requirements
 
