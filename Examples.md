@@ -144,9 +144,9 @@ Formal Usage
 	-sqlusername [string]  : username of MySQL Server BAI database
 	-sqlpassword [string]  : password of MySQL Server BAI database
 	-cleartrain            : clear train database
-	-workingfolder [string]: working directory name for input files (def: same as exe)
+	-inputfolder [string]  : working directory name for input files (def: same as exe)
 	-exefolder [string]    : exe directory name for executables; ATOR.exe and FD.exe (def: same as exe)
-	-tempfolder [string]   : temp directory name for temporary and output files (def: same as exe)
+	-outputfolder [string] : temp directory name for temporary and output files (def: same as exe)
 	 single view options only
 	 
 	-view [int]            : input object view number (def: 0) [if > 0, must append ".viewX" to file name]
